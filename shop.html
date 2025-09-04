@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce | Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Shop Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart 🛒 <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="product-grid">
+  <div class="product">
+    <img src="shirt.png" alt="T-Shirt">
+    <h3>T-Shirt</h3>
+    <p>$20</p>
+    <button onclick="addToCart('T-Shirt', 20, 'https://iili.io/KBtXuFp.png')">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="shoes.jpg" alt="Shoes">
+    <h3>Shoes</h3>
+    <p>$50</p>
+    <button onclick="addToCart('Shoes', 50, 'https://iili.io/KBtNQpI.jpg')">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="Laptop.png" alt="Laptop">
+    <h3>Laptop</h3>
+    <p>$800</p>
+    <button onclick="addToCart('Laptop', 800, 'https://iili.io/KBtjytn.png')">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="smartWatches.jpg" alt="Watch">
+    <h3>Smart Watch</h3>
+    <p>$150</p>
+    <button onclick="addToCart('Smart Watch', 150, 'https://iili.io/KBteyJ4.jpg')">Add to Cart</button>
+  </div>
+</main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

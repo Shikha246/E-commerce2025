@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce | Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Your Cart</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart 🛒 <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+  <div id="cart-items" class="cart-container"></div>
+  <button onclick="window.location.href='shop.html'" class="btn">Continue Shopping</button>
+  <button onclick="checkout()" class="btn">Proceed to Checkout</button>
+</main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
